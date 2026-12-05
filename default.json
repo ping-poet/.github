@@ -1,12 +1,13 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": [
-    "The one shared Renovate preset for every repo Dreamwright works in, on activescott and ping-poet. A repo extends it with \"github>ping-poet/.github\" and keeps its own packageRules in its renovate.json. Policy: Scott's 2026-11-07 decisions on ping-poet/dreamwright#748.",
+    "The one shared Renovate preset for every repo Dreamwright works in, on activescott and ping-poet. A repo extends it with \"github>ping-poet/.github\" and keeps its own packageRules in its renovate.json. Policy: Scott's 2026-11-07 decisions on ping-poet/dreamwright#748. Renovate assigns its pull requests to olyapop, the assistant that updates and merges them once Scott approves; a repo that sets its own `assignees` in renovate.json replaces this one.",
     "This repo is public on purpose: Mend's hosted app can't read a private preset from another account, so the old preset in ping-poet/dreamwright (private) never reached the activescott repos.",
     "Based on activescott/tinkerbell's renovate.json, which has run since tinkerbell#184."
   ],
   "extends": ["config:recommended"],
   "timezone": "America/Los_Angeles",
+  "assignees": ["olyapop"],
   "minimumReleaseAge": "3 days",
   "internalChecksFilter": "strict",
   "prConcurrentLimit": 5,
