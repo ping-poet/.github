@@ -10,6 +10,7 @@
   "minimumReleaseAge": "3 days",
   "internalChecksFilter": "strict",
   "prConcurrentLimit": 5,
+  "assignAutomerge": true,
   "prHourlyLimit": 2,
   "rebaseWhen": "conflicted",
   "semanticCommits": "enabled",
