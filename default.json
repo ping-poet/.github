@@ -34,10 +34,11 @@
       "semanticCommitType": "chore"
     },
     {
-      "description": "Each major opens as its own PR once it passes minimumReleaseAge. Not grouped, not auto-merged, and never held for Dependency Dashboard approval (Scott, 11-07: 'we'd just never see them').",
+      "description": "Each major opens as its own PR once it passes minimumReleaseAge, in one window: the first day of the month (Pacific), so a month of majors arrives together, not a few every week (Scott, 2026-12-29). Not grouped, not auto-merged, and never held for Dependency Dashboard approval (Scott, 11-07: 'we would just never see them'). Security fixes skip this schedule: vulnerabilityAlerts opens them at once.",
       "matchUpdateTypes": ["major"],
       "dependencyDashboardApproval": false,
-      "automerge": false
+      "automerge": false,
+      "schedule": ["on the first day of the month"]
     },
     {
       "description": "Security fixes go first when prConcurrentLimit is reached. prPriority isn't allowed under vulnerabilityAlerts, so it is set here; matchJsonata on vulnerabilityFixVersion is how tinkerbell matches a vulnerability fix.",
